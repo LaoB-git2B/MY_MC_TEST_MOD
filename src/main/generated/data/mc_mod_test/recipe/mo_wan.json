@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_mo_wan",
+  "key": {
+    "a": "minecraft:netherite_block",
+    "b": "mc_mod_test:ni_zhou"
+  },
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "result": {
+    "id": "mc_mod_test:mo_wan"
+  }
+}

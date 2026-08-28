@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_mo_wan",
+  "criteria": {
+    "get_zhi_ying": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:zhi_ying"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "你干嘛？嗨嗨哟",
+    "icon": {
+      "id": "mc_mod_test:zhi_ying"
+    },
+    "title": "神的开端"
+  },
+  "requirements": [
+    [
+      "get_zhi_ying"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

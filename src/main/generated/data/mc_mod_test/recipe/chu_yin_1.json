@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "craft_chu_yin_1",
+  "ingredients": [
+    "minecraft:emerald_block",
+    "minecraft:lapis_block",
+    "minecraft:copper_block",
+    "minecraft:iron_block",
+    "minecraft:gold_block",
+    "minecraft:diamond_block",
+    "minecraft:netherite_block",
+    "minecraft:dragon_head",
+    "mc_mod_test:chu_yin"
+  ],
+  "result": {
+    "id": "mc_mod_test:chu_yin_1"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "got_wu_di_kuang": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:wu_di_kuang"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "background": "mc_mod_test:gui/advancements/backgrounds/adventure",
+    "description": "这似乎有一段神秘过往",
+    "icon": {
+      "id": "mc_mod_test:wu_di_kuang"
+    },
+    "title": "无敌之进度"
+  },
+  "requirements": [
+    [
+      "got_wu_di_kuang"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

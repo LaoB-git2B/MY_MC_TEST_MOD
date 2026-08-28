@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "craft_ni_zhou",
+  "ingredients": [
+    "minecraft:large_fern",
+    "minecraft:tall_grass",
+    "minecraft:diamond_horse_armor",
+    "minecraft:nautilus_shell",
+    "minecraft:deepslate_emerald_ore",
+    "minecraft:totem_of_undying",
+    "minecraft:music_disc_11",
+    "minecraft:music_disc_5",
+    "mc_mod_test:chu_yin_2"
+  ],
+  "result": {
+    "id": "mc_mod_test:ni_zhou"
+  }
+}

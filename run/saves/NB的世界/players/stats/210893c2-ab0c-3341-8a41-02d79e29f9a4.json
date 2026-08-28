@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:rotten_flesh": 2
+    },
+    "minecraft:killed": {
+      "minecraft:creeper": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:rotten_flesh": 2
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1497,
+      "minecraft:walk_one_cm": 18054,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:play_time": 1497,
+      "minecraft:damage_dealt": 200,
+      "minecraft:jump": 20,
+      "minecraft:time_since_death": 1497,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 487,
+      "minecraft:fall_one_cm": 1250,
+      "minecraft:total_world_time": 1658,
+      "minecraft:fly_one_cm": 25021
+    }
+  },
+  "DataVersion": 4903
+}

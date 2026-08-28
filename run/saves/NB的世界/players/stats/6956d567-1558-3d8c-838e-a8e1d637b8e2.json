@@ -1,0 +1,61 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 7,
+      "minecraft:time_since_rest": 24680,
+      "minecraft:walk_one_cm": 71091,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 17,
+      "minecraft:walk_under_water_one_cm": 1349,
+      "minecraft:damage_dealt": 2780,
+      "minecraft:play_time": 24680,
+      "minecraft:jump": 143,
+      "minecraft:time_since_death": 24680,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 5142,
+      "minecraft:open_chest": 6,
+      "minecraft:total_world_time": 24885,
+      "minecraft:fly_one_cm": 45291,
+      "minecraft:walk_on_water_one_cm": 6424,
+      "minecraft:crouch_one_cm": 36,
+      "minecraft:sneak_time": 29,
+      "minecraft:climb_one_cm": 984
+    },
+    "minecraft:dropped": {
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:porkchop": 1,
+      "minecraft:carrot": 2,
+      "minecraft:string": 2,
+      "minecraft:potato": 4,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:leather": 4,
+      "minecraft:bone": 3,
+      "minecraft:arrow": 1,
+      "minecraft:spider_eye": 2,
+      "minecraft:beef": 5
+    },
+    "minecraft:used": {
+      "mc_mod_test:zhi_ying": 5,
+      "minecraft:crafting_table": 19,
+      "minecraft:apple": 1,
+      "mc_mod_test:sb": 5,
+      "minecraft:potato": 8,
+      "minecraft:obsidian": 8
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:horse": 1,
+      "minecraft:skeleton": 2,
+      "minecraft:zombie_villager": 1,
+      "minecraft:pig": 2,
+      "minecraft:sheep": 1,
+      "minecraft:cow": 2,
+      "minecraft:witch": 1,
+      "minecraft:villager": 4,
+      "minecraft:spider": 2
+    }
+  },
+  "DataVersion": 4903
+}

@@ -1,0 +1,36 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-26 13:56:43 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_poppy": {
+    "criteria": {
+      "has_poppy": "2026-08-26 13:56:43 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/got_nb_tao": {
+    "criteria": {
+      "got_chestplate": "2026-08-26 13:56:43 +0800",
+      "got_helmet": "2026-08-26 13:56:43 +0800",
+      "got_boots": "2026-08-26 13:56:43 +0800",
+      "got_leggings": "2026-08-26 13:56:43 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/suspicious_stew_from_poppy": {
+    "criteria": {
+      "has_poppy": "2026-08-26 13:56:43 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/got_wu_di_kai_jia": {
+    "criteria": {
+      "got_wu_di_kai_jia": "2026-08-26 13:56:43 +0800"
+    },
+    "done": true
+  },
+  "DataVersion": 4903
+}

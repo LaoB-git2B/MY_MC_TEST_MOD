@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "craft_chu_yin",
+  "ingredients": [
+    "minecraft:wooden_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:golden_sword",
+    "minecraft:diamond_sword",
+    "minecraft:netherite_sword",
+    "minecraft:copper_sword",
+    "mc_mod_test:nai_long_kuang",
+    "mc_mod_test:wu_di_kuang"
+  ],
+  "result": {
+    "id": "mc_mod_test:chu_yin"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "parent": "minecraft:mc_mod_test/got_wu_di_kai_jia",
+  "criteria": {
+    "got_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:armor_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "got_chestplate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:armor_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "got_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:armor_helmet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "got_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:armor_leggings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "NB!! 温馨提示：你神了",
+    "icon": {
+      "id": "mc_mod_test:wu_de_kuang_block"
+    },
+    "title": "铠甲合体!!!!!!!"
+  },
+  "requirements": [
+    [
+      "got_leggings"
+    ],
+    [
+      "got_boots"
+    ],
+    [
+      "got_chestplate"
+    ],
+    [
+      "got_helmet"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

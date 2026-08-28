@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:rotten_flesh": 4
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 7
+    },
+    "minecraft:used": {
+      "mc_mod_test:armor_boots": 1,
+      "mc_mod_test:zhi_ying": 1,
+      "mc_mod_test:armor_chestplate": 1,
+      "mc_mod_test:armor_leggings": 1,
+      "mc_mod_test:armor_helmet": 1,
+      "minecraft:dirt": 7
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 318,
+      "minecraft:time_since_rest": 6456,
+      "minecraft:walk_one_cm": 15279,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 11,
+      "minecraft:walk_under_water_one_cm": 149,
+      "minecraft:damage_dealt": 2100,
+      "minecraft:play_time": 6456,
+      "minecraft:jump": 28,
+      "minecraft:time_since_death": 6456,
+      "minecraft:drop": 4,
+      "minecraft:fall_one_cm": 17309,
+      "minecraft:total_world_time": 6456,
+      "minecraft:fly_one_cm": 90016,
+      "minecraft:walk_on_water_one_cm": 49,
+      "minecraft:sneak_time": 385
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 6,
+      "minecraft:skeleton": 4,
+      "minecraft:cow": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 7,
+      "minecraft:arrow": 3,
+      "minecraft:bone": 3,
+      "minecraft:rotten_flesh": 4
+    }
+  },
+  "DataVersion": 4903
+}

@@ -1,0 +1,74 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:granite": 2,
+      "minecraft:dirt": 3,
+      "minecraft:andesite": 10,
+      "minecraft:grass_block": 2,
+      "minecraft:gravel": 16,
+      "mc_mod_test:round_cat_block": 1,
+      "minecraft:tuff": 13,
+      "minecraft:deepslate": 652,
+      "minecraft:oak_leaves": 2,
+      "minecraft:deepslate_diamond_ore": 4,
+      "minecraft:deepslate_redstone_ore": 6,
+      "minecraft:copper_ore": 4,
+      "minecraft:stone": 89,
+      "mc_mod_test:big_dog_block": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:ominous_bottle": 1,
+      "mc_mod_test:round_cat_kuang": 1,
+      "minecraft:cobblestone": 88,
+      "minecraft:flint": 1,
+      "minecraft:gravel": 14,
+      "minecraft:bone": 3,
+      "minecraft:arrow": 1,
+      "minecraft:raw_copper": 14,
+      "minecraft:redstone": 13,
+      "minecraft:cobbled_deepslate": 326,
+      "minecraft:andesite": 10,
+      "minecraft:tuff": 9,
+      "minecraft:crossbow": 1,
+      "mc_mod_test:big_dog_kuang": 2,
+      "minecraft:diamond": 1,
+      "minecraft:granite": 2,
+      "minecraft:white_banner": 1
+    },
+    "minecraft:used": {
+      "mc_mod_test:sb": 1,
+      "mc_mod_test:niu_lai": 1,
+      "mc_mod_test:round_cat_block": 63,
+      "mc_mod_test:nai_long": 818
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 207,
+      "minecraft:time_since_rest": 10849,
+      "minecraft:walk_one_cm": 41865,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 47537,
+      "minecraft:mob_kills": 22,
+      "minecraft:play_time": 10849,
+      "minecraft:damage_dealt": 4430,
+      "minecraft:jump": 16,
+      "minecraft:time_since_death": 10849,
+      "minecraft:sprint_one_cm": 6,
+      "minecraft:fall_one_cm": 1106,
+      "minecraft:total_world_time": 10975,
+      "minecraft:fly_one_cm": 498286,
+      "minecraft:walk_on_water_one_cm": 7973,
+      "minecraft:sneak_time": 1873
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:pillager": 7,
+      "minecraft:skeleton": 7,
+      "minecraft:parched": 1,
+      "minecraft:creeper": 3,
+      "minecraft:cow": 1,
+      "minecraft:villager": 1,
+      "minecraft:spider": 1
+    }
+  },
+  "DataVersion": 4903
+}

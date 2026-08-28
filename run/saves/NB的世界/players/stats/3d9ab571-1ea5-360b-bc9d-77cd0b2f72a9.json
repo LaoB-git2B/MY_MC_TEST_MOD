@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "mc_mod_test:chu_yin_1": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 3999,
+      "minecraft:walk_one_cm": 2649,
+      "minecraft:total_world_time": 4010,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1217,
+      "minecraft:crouch_one_cm": 8,
+      "minecraft:sneak_time": 88,
+      "minecraft:play_time": 3999,
+      "minecraft:jump": 17,
+      "minecraft:time_since_death": 3999,
+      "minecraft:drop": 3
+    },
+    "minecraft:dropped": {
+      "mc_mod_test:round_cat_block": 1,
+      "minecraft:stone": 1,
+      "minecraft:oak_log": 1
+    },
+    "minecraft:used": {
+      "mc_mod_test:round_cat_block": 45
+    }
+  },
+  "DataVersion": 4903
+}

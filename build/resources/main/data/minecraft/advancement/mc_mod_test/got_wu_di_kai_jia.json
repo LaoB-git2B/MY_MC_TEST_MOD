@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_mo_wan",
+  "criteria": {
+    "got_wu_di_kai_jia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:armor_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "低调i🤫🤫🤫🤫",
+    "icon": {
+      "id": "mc_mod_test:armor_chestplate"
+    },
+    "title": "什么，无敌铠甲"
+  },
+  "requirements": [
+    [
+      "got_wu_di_kai_jia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

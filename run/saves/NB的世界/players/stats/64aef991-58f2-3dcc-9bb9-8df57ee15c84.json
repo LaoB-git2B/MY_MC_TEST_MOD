@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 12734,
+      "minecraft:walk_one_cm": 8954,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 7876,
+      "minecraft:play_time": 12734,
+      "minecraft:jump": 25,
+      "minecraft:time_since_death": 12734,
+      "minecraft:sprint_one_cm": 3607,
+      "minecraft:total_world_time": 13403,
+      "minecraft:fly_one_cm": 43727,
+      "minecraft:walk_on_water_one_cm": 4252,
+      "minecraft:crouch_one_cm": 134,
+      "minecraft:sneak_time": 736
+    },
+    "minecraft:used": {
+      "mc_mod_test:zhi_ying": 3,
+      "mc_mod_test:big_dog_block": 1,
+      "minecraft:andesite": 6
+    }
+  },
+  "DataVersion": 4903
+}

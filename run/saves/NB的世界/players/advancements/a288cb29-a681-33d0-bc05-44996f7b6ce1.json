@@ -1,0 +1,30 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-26 12:53:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/got_nb_tao": {
+    "criteria": {
+      "got_chestplate": "2026-08-26 12:53:29 +0800",
+      "got_helmet": "2026-08-26 12:53:29 +0800",
+      "got_boots": "2026-08-26 12:53:29 +0800",
+      "got_leggings": "2026-08-26 12:53:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-08-26 12:53:31 +0800"
+    },
+    "done": false
+  },
+  "minecraft:mc_mod_test/got_wu_di_kai_jia": {
+    "criteria": {
+      "got_wu_di_kai_jia": "2026-08-26 12:53:29 +0800"
+    },
+    "done": true
+  },
+  "DataVersion": 4903
+}

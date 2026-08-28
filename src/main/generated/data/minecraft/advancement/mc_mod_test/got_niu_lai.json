@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_zhi_ying",
+  "criteria": {
+    "get_niu_lai": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:niu_lai"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "你知道吗？并不是所有的无敌都是无敌！！！",
+    "icon": {
+      "id": "mc_mod_test:niu_lai"
+    },
+    "title": "这期真神了！！！！"
+  },
+  "requirements": [
+    [
+      "get_niu_lai"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

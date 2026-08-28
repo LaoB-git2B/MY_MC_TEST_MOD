@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "mc_mod_test",
+  "version": "${version}",
+  "name": "mc_mod_test",
+  "description": "None",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/mc_mod_test/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.test.mc_mod_test.client.Mc_mod_testDataGenerator"
+    ],
+    "client": [
+      "org.test.mc_mod_test.client.Mc_mod_testClient"
+    ],
+    "fabric-datagen": [
+      "org.test.mc_mod_test.client.Mc_mod_testDataGenerator"
+    ],
+    "main": [
+      "org.test.mc_mod_test.Mc_mod_test"
+    ]
+  },
+  "mixins": [
+    "mc_mod_test.mixins.json",
+    {
+      "config": "mc_mod_test.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

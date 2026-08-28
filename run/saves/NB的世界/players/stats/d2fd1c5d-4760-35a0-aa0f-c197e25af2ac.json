@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "mc_mod_test:chu_yin": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 949,
+      "minecraft:total_world_time": 961,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 949,
+      "minecraft:time_since_death": 949
+    }
+  },
+  "DataVersion": 4903
+}

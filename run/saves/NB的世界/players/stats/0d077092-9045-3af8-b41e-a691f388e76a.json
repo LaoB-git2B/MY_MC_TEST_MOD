@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 5208,
+      "minecraft:time_since_rest": 816,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:walk_one_cm": 735,
+      "minecraft:total_world_time": 981,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 5890,
+      "minecraft:play_time": 816,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 816
+    }
+  },
+  "DataVersion": 4903
+}

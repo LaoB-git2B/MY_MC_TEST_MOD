@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:skeleton": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:ink_sac": 3,
+      "minecraft:bone": 1
+    },
+    "minecraft:used": {
+      "minecraft:happy_ghast_spawn_egg": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2009,
+      "minecraft:walk_one_cm": 2586,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 1696,
+      "minecraft:damage_taken": 180,
+      "minecraft:play_time": 2009,
+      "minecraft:damage_dealt": 160,
+      "minecraft:jump": 5,
+      "minecraft:time_since_death": 2009,
+      "minecraft:sprint_one_cm": 328,
+      "minecraft:happy_ghast_one_cm": 1201,
+      "minecraft:swim_one_cm": 2153,
+      "minecraft:total_world_time": 2056,
+      "minecraft:fly_one_cm": 6153,
+      "minecraft:walk_on_water_one_cm": 1208,
+      "minecraft:sneak_time": 3
+    }
+  },
+  "DataVersion": 4903
+}

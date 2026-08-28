@@ -1,0 +1,72 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 2,
+      "minecraft:dirt_path": 2
+    },
+    "minecraft:used": {
+      "minecraft:villager_spawn_egg": 35,
+      "mc_mod_test:zhi_ying": 4,
+      "minecraft:ominous_bottle": 1,
+      "mc_mod_test:sb": 1,
+      "mc_mod_test:nai_long": 35,
+      "minecraft:dandelion": 1,
+      "minecraft:dirt": 1,
+      "minecraft:cobblestone": 34
+    },
+    "minecraft:picked_up": {
+      "minecraft:ominous_bottle": 1,
+      "minecraft:dirt": 2,
+      "minecraft:stick": 1,
+      "minecraft:white_wool": 3,
+      "minecraft:saddle": 1,
+      "minecraft:feather": 1,
+      "minecraft:chicken": 1,
+      "minecraft:arrow": 2,
+      "minecraft:bone": 1,
+      "minecraft:redstone": 22,
+      "minecraft:rotten_flesh": 5,
+      "minecraft:crossbow": 1,
+      "minecraft:glowstone_dust": 1,
+      "minecraft:glass_bottle": 2,
+      "minecraft:white_banner": 5,
+      "minecraft:mutton": 5,
+      "minecraft:emerald": 1,
+      "minecraft:gunpowder": 8,
+      "minecraft:spider_eye": 1,
+      "minecraft:glow_ink_sac": 14
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 234,
+      "minecraft:talked_to_villager": 1,
+      "minecraft:time_since_rest": 3884,
+      "minecraft:walk_one_cm": 52446,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 38,
+      "minecraft:play_time": 15655,
+      "minecraft:damage_dealt": 8850,
+      "minecraft:jump": 91,
+      "minecraft:time_since_death": 3852,
+      "minecraft:sprint_one_cm": 2033,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 8313,
+      "minecraft:total_world_time": 15903,
+      "minecraft:fly_one_cm": 283698,
+      "minecraft:crouch_one_cm": 1008,
+      "minecraft:sneak_time": 740,
+      "minecraft:raid_trigger": 1,
+      "minecraft:deaths": 2
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:pillager": 22,
+      "minecraft:sheep": 3,
+      "minecraft:cow": 1,
+      "minecraft:witch": 4,
+      "minecraft:villager": 1,
+      "minecraft:vindicator": 5,
+      "minecraft:ravager": 1
+    }
+  },
+  "DataVersion": 4903
+}

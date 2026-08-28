@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_niu_lai",
+  "key": {
+    "a": "mc_mod_test:zhi_ying",
+    "b": "mc_mod_test:ye_shen_gou_nai"
+  },
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "result": {
+    "id": "mc_mod_test:niu_lai"
+  }
+}

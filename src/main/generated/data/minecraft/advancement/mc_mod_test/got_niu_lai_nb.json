@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:mc_mod_test/got_niu_lai",
+  "criteria": {
+    "get_niu_lai_nb": {
+      "conditions": {
+        "item": {
+          "items": "mc_mod_test:niu_lai"
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "display": {
+    "description": "坏了，这期真是神人了！！！",
+    "icon": {
+      "id": "mc_mod_test:niu_lai"
+    },
+    "title": "君临天下 Pro Max"
+  },
+  "requirements": [
+    [
+      "get_niu_lai_nb"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

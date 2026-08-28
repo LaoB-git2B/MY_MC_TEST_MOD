@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_ni_zhou",
+  "criteria": {
+    "got_mo_wan": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:mo_wan"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "助我破鼎！！！！！",
+    "icon": {
+      "id": "mc_mod_test:mo_wan"
+    },
+    "title": "怎么一半灵珠一半魔丸的"
+  },
+  "requirements": [
+    [
+      "got_mo_wan"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "craft_sb",
+  "key": {
+    "a": "mc_mod_test:wu_di_kuang",
+    "b": "mc_mod_test:ye_shen_gou_nai"
+  },
+  "pattern": [
+    " a ",
+    "bab",
+    " a "
+  ],
+  "result": {
+    "id": "mc_mod_test:sb"
+  }
+}

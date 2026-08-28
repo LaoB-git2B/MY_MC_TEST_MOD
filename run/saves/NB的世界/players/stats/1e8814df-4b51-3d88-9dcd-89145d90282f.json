@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:horn_coral_wall_fan": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 70,
+      "minecraft:time_since_rest": 1774,
+      "minecraft:walk_one_cm": 68,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 10444,
+      "minecraft:play_time": 1774,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 1774,
+      "minecraft:fall_one_cm": 3799,
+      "minecraft:total_world_time": 15248,
+      "minecraft:fly_one_cm": 47288,
+      "minecraft:walk_on_water_one_cm": 86,
+      "minecraft:sneak_time": 68
+    }
+  },
+  "DataVersion": 4903
+}

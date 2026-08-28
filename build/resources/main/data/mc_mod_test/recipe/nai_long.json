@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "craft_nai_long",
+  "key": {
+    "a": "mc_mod_test:mo_wan",
+    "b": "mc_mod_test:sb",
+    "c": "mc_mod_test:nai_long_kuang",
+    "d": "mc_mod_test:cat_and_dog",
+    "e": "mc_mod_test:wu_di_kuang"
+  },
+  "pattern": [
+    "aba",
+    "cdc",
+    " e "
+  ],
+  "result": {
+    "id": "mc_mod_test:nai_long"
+  }
+}

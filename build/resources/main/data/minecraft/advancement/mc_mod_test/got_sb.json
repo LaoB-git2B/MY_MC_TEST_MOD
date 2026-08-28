@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_mo_wan",
+  "criteria": {
+    "got_sb": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:sb"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "十年前的愁难道不报了吗？",
+    "icon": {
+      "id": "mc_mod_test:sb"
+    },
+    "title": "嘉豪！！！"
+  },
+  "requirements": [
+    [
+      "got_sb"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

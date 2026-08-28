@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_nb_chestplate",
+  "key": {
+    "a": "mc_mod_test:ye_shen_gou_nai",
+    "b": "mc_mod_test:wu_di_kuang",
+    "c": "mc_mod_test:mo_wan",
+    "d": "mc_mod_test:nai_long_kuang"
+  },
+  "pattern": [
+    "a a",
+    "cbc",
+    "ada"
+  ],
+  "result": {
+    "id": "mc_mod_test:armor_chestplate"
+  }
+}

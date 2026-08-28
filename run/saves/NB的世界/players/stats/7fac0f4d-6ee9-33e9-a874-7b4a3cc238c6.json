@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 747,
+      "minecraft:walk_one_cm": 64,
+      "minecraft:total_world_time": 1562,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 747,
+      "minecraft:time_since_death": 747,
+      "minecraft:drop": 3
+    },
+    "minecraft:dropped": {
+      "mc_mod_test:zhi_ying": 1,
+      "mc_mod_test:nai_long": 1,
+      "mc_mod_test:niu_lai": 1
+    },
+    "minecraft:picked_up": {
+      "mc_mod_test:nai_long": 1,
+      "mc_mod_test:zhi_ying": 1
+    }
+  },
+  "DataVersion": 4903
+}

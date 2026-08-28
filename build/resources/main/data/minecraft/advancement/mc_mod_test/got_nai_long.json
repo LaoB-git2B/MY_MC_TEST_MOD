@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_cat_and_dog",
+  "criteria": {
+    "got_nai_long": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:nai_long"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "我挖的比你快，你不炸了吗？",
+    "icon": {
+      "id": "mc_mod_test:nai_long"
+    },
+    "title": "无敌奶龙"
+  },
+  "requirements": [
+    [
+      "got_nai_long"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

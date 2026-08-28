@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_nb_helmet",
+  "key": {
+    "a": "mc_mod_test:wu_di_kuang",
+    "b": "mc_mod_test:ye_shen_gou_nai",
+    "c": "mc_mod_test:nai_long_kuang"
+  },
+  "pattern": [
+    "aba",
+    "c c"
+  ],
+  "result": {
+    "id": "mc_mod_test:armor_helmet"
+  }
+}

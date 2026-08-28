@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1556,
+      "minecraft:walk_one_cm": 585,
+      "minecraft:leave_game": 2,
+      "minecraft:walk_under_water_one_cm": 725,
+      "minecraft:play_time": 1556,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 1556,
+      "minecraft:drop": 1,
+      "minecraft:total_world_time": 1719,
+      "minecraft:fly_one_cm": 5668,
+      "minecraft:walk_on_water_one_cm": 272,
+      "minecraft:crouch_one_cm": 53,
+      "minecraft:sneak_time": 96
+    },
+    "minecraft:dropped": {
+      "minecraft:wheat_seeds": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:wheat_seeds": 1
+    }
+  },
+  "DataVersion": 4903
+}

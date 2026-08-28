@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 246,
+      "minecraft:time_since_rest": 419,
+      "minecraft:walk_one_cm": 748,
+      "minecraft:total_world_time": 530,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 680,
+      "minecraft:play_time": 419,
+      "minecraft:jump": 2,
+      "minecraft:time_since_death": 419
+    },
+    "minecraft:used": {
+      "mc_mod_test:armor_chestplate": 1
+    }
+  },
+  "DataVersion": 4903
+}

@@ -1,0 +1,61 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 40740,
+      "minecraft:time_since_rest": 342,
+      "minecraft:walk_one_cm": 28127,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 67,
+      "minecraft:damage_taken": 680,
+      "minecraft:damage_dealt": 319997,
+      "minecraft:play_time": 11379,
+      "minecraft:jump": 53,
+      "minecraft:time_since_death": 300,
+      "minecraft:sprint_one_cm": 3007,
+      "minecraft:fall_one_cm": 288989,
+      "minecraft:total_world_time": 11469,
+      "minecraft:fly_one_cm": 44984,
+      "minecraft:walk_on_water_one_cm": 2,
+      "minecraft:crouch_one_cm": 332,
+      "minecraft:sneak_time": 393,
+      "minecraft:deaths": 2
+    },
+    "minecraft:mined": {
+      "mc_mod_test:round_cat_block": 7,
+      "minecraft:dirt": 1,
+      "minecraft:grass_block": 2
+    },
+    "minecraft:killed_by": {
+      "minecraft:warden": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 12,
+      "mc_mod_test:round_cat_kuang": 7,
+      "mc_mod_test:armor_helmet": 1,
+      "minecraft:feather": 2,
+      "mc_mod_test:zhi_ying": 1,
+      "mc_mod_test:armor_boots": 1,
+      "mc_mod_test:armor_leggings": 1,
+      "mc_mod_test:niu_lai": 1,
+      "minecraft:sculk_catalyst": 39,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:warden_spawn_egg": 63,
+      "mc_mod_test:armor_chestplate": 1,
+      "minecraft:glow_ink_sac": 8
+    },
+    "minecraft:killed": {
+      "minecraft:skeleton": 2,
+      "minecraft:warden": 64,
+      "minecraft:enderman": 1
+    },
+    "minecraft:used": {
+      "minecraft:warden_spawn_egg": 64,
+      "mc_mod_test:zhi_ying": 1,
+      "minecraft:clay": 2,
+      "mc_mod_test:niu_lai": 1,
+      "mc_mod_test:round_cat_block": 6,
+      "mc_mod_test:nai_long": 11
+    }
+  },
+  "DataVersion": 4903
+}

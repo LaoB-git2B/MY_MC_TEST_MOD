@@ -1,0 +1,57 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:skeleton": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 23704,
+      "minecraft:walk_one_cm": 101864,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 1015,
+      "minecraft:damage_dealt": 170,
+      "minecraft:play_time": 79395,
+      "minecraft:jump": 98,
+      "minecraft:time_since_death": 79395,
+      "minecraft:sprint_one_cm": 2905,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:total_world_time": 84461,
+      "minecraft:fly_one_cm": 32814,
+      "minecraft:walk_on_water_one_cm": 4962,
+      "minecraft:crouch_one_cm": 71,
+      "minecraft:sneak_time": 305,
+      "minecraft:climb_one_cm": 2072
+    },
+    "minecraft:picked_up": {
+      "minecraft:wheat_seeds": 1,
+      "minecraft:cherry_planks": 6,
+      "minecraft:bone": 2,
+      "minecraft:arrow": 2
+    },
+    "minecraft:mined": {
+      "minecraft:glass_pane": 1,
+      "minecraft:cherry_planks": 13
+    },
+    "minecraft:used": {
+      "minecraft:cherry_trapdoor": 3,
+      "minecraft:cherry_planks": 589,
+      "minecraft:campfire": 1,
+      "minecraft:tnt_minecart": 55,
+      "minecraft:tnt": 26,
+      "minecraft:rail": 2,
+      "minecraft:pink_bed": 2,
+      "minecraft:glass": 86,
+      "minecraft:cherry_slab": 102,
+      "minecraft:cherry_stairs": 2,
+      "minecraft:ladder": 4,
+      "mc_mod_test:niu_lai": 1,
+      "minecraft:cherry_door": 3,
+      "minecraft:glass_pane": 75,
+      "mc_mod_test:nai_long": 14,
+      "minecraft:goat_horn": 2,
+      "minecraft:torch": 18
+    }
+  },
+  "DataVersion": 4903
+}

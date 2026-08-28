@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "mc_mod_test:block/round_cat_block"
+    }
+  }
+}

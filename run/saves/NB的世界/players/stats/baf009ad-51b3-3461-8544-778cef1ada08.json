@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "mc_mod_test:round_cat_block": 2,
+      "mc_mod_test:nai_long_block": 2,
+      "mc_mod_test:wu_de_kuang_block": 2,
+      "mc_mod_test:big_dog_block": 2
+    },
+    "minecraft:used": {
+      "mc_mod_test:nai_long_block": 2,
+      "mc_mod_test:wu_de_kuang_block": 2,
+      "mc_mod_test:round_cat_block": 2,
+      "mc_mod_test:big_dog_block": 2,
+      "mc_mod_test:nai_long": 8
+    },
+    "minecraft:picked_up": {
+      "mc_mod_test:round_cat_kuang": 2,
+      "mc_mod_test:big_dog_kuang": 2,
+      "mc_mod_test:wu_di_kuang": 2,
+      "mc_mod_test:nai_long_kuang": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 12,
+      "minecraft:time_since_rest": 893,
+      "minecraft:walk_one_cm": 476,
+      "minecraft:total_world_time": 908,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 557,
+      "minecraft:sneak_time": 6,
+      "minecraft:play_time": 893,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 893
+    }
+  },
+  "DataVersion": 4903
+}

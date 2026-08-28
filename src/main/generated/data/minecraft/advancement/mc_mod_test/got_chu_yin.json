@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/root",
+  "criteria": {
+    "got_chu_yin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:chu_yin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "我就炸俞(细节)你气不气i🤣🤣🤣",
+    "icon": {
+      "id": "mc_mod_test:chu_yin"
+    },
+    "title": "催化剂这一块"
+  },
+  "requirements": [
+    [
+      "got_chu_yin"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

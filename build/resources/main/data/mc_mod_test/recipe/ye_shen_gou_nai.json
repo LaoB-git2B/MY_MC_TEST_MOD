@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "craft_ye_shen_gou_nai",
+  "ingredients": [
+    "mc_mod_test:wu_di_kuang",
+    "mc_mod_test:nai_long_kuang",
+    "mc_mod_test:round_cat_kuang",
+    "mc_mod_test:big_dog_kuang",
+    "mc_mod_test:mo_wan"
+  ],
+  "result": {
+    "id": "mc_mod_test:ye_shen_gou_nai"
+  }
+}

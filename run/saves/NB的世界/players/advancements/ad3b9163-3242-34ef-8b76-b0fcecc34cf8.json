@@ -1,0 +1,27 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-25 17:21:21 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/got_zhi_ying": {
+    "criteria": {
+      "get_zhi_ying": "2026-08-25 17:21:21 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/root": {
+    "criteria": {
+      "got_wu_di_kuang": "2026-08-25 17:21:44 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-08-25 17:21:23 +0800"
+    },
+    "done": false
+  },
+  "DataVersion": 4903
+}

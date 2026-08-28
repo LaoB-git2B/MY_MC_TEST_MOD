@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 12,
+      "minecraft:time_since_rest": 365,
+      "minecraft:total_world_time": 380,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 103342,
+      "minecraft:play_time": 365,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 365
+    }
+  },
+  "DataVersion": 4903
+}

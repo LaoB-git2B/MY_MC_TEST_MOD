@@ -1,0 +1,63 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/got_zhi_ying": {
+    "criteria": {
+      "get_zhi_ying": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "mc_mod_test:recipes/misc/mo_wan": {
+    "criteria": {
+      "has_crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:mc_mod_test/root": {
+    "criteria": {
+      "got_wu_di_kuang": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "mc_mod_test:recipes/misc/ni_zhou": {
+    "criteria": {
+      "has_crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "mc_mod_test:recipes/misc/chu_yin": {
+    "criteria": {
+      "has_crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "mc_mod_test:recipes/misc/chu_yin_2": {
+    "criteria": {
+      "has_crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "mc_mod_test:recipes/misc/chu_yin_1": {
+    "criteria": {
+      "has_crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-08-25 19:32:05 +0800"
+    },
+    "done": false
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-08-25 19:32:04 +0800"
+    },
+    "done": true
+  },
+  "DataVersion": 4903
+}

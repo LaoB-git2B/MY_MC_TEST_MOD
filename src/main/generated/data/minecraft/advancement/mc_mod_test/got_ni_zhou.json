@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_chu_yin",
+  "criteria": {
+    "got_ni_zhou": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:ni_zhou"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "饿，就吃饭！！",
+    "icon": {
+      "id": "mc_mod_test:ni_zhou"
+    },
+    "title": "尼肘"
+  },
+  "requirements": [
+    [
+      "got_ni_zhou"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

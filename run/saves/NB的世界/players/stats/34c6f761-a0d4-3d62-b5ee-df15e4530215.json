@@ -1,0 +1,60 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:iron_golem": 19,
+      "minecraft:villager": 8
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 760,
+      "minecraft:time_since_rest": 8967,
+      "minecraft:walk_one_cm": 34270,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 27,
+      "minecraft:damage_dealt": 20390,
+      "minecraft:play_time": 8967,
+      "minecraft:damage_absorbed": 853,
+      "minecraft:jump": 80,
+      "minecraft:time_since_death": 8967,
+      "minecraft:sprint_one_cm": 9174,
+      "minecraft:open_chest": 1,
+      "minecraft:fall_one_cm": 30680,
+      "minecraft:total_world_time": 18352,
+      "minecraft:fly_one_cm": 45302,
+      "minecraft:crouch_one_cm": 55,
+      "minecraft:sneak_time": 56
+    },
+    "minecraft:picked_up": {
+      "minecraft:tuff": 4,
+      "minecraft:carrot": 2,
+      "minecraft:dirt": 7,
+      "mc_mod_test:round_cat_kuang": 2,
+      "minecraft:cobblestone": 24,
+      "minecraft:poppy": 8,
+      "minecraft:flint": 2,
+      "mc_mod_test:wu_di_kuang": 2,
+      "minecraft:gravel": 2,
+      "minecraft:iron_ingot": 51,
+      "minecraft:cobbled_deepslate": 87,
+      "minecraft:andesite": 1
+    },
+    "minecraft:used": {
+      "mc_mod_test:zhi_ying": 1,
+      "mc_mod_test:niu_lai": 1,
+      "mc_mod_test:nai_long": 134
+    },
+    "minecraft:mined": {
+      "minecraft:gravel": 4,
+      "minecraft:tuff": 4,
+      "minecraft:short_grass": 6,
+      "mc_mod_test:round_cat_block": 2,
+      "minecraft:deepslate": 89,
+      "minecraft:dirt_path": 1,
+      "minecraft:dirt": 3,
+      "minecraft:andesite": 1,
+      "minecraft:grass_block": 8,
+      "mc_mod_test:wu_de_kuang_block": 2,
+      "minecraft:stone": 27
+    }
+  },
+  "DataVersion": 4903
+}

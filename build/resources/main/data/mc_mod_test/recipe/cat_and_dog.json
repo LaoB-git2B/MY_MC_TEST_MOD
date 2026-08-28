@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "craft_cat_and_dog",
+  "key": {
+    "a": "mc_mod_test:round_cat_kuang",
+    "b": "mc_mod_test:wu_di_kuang",
+    "c": "mc_mod_test:big_dog_kuang",
+    "d": "mc_mod_test:mo_wan"
+  },
+  "pattern": [
+    "dbd",
+    "abc",
+    " b "
+  ],
+  "result": {
+    "id": "mc_mod_test:cat_and_dog"
+  }
+}

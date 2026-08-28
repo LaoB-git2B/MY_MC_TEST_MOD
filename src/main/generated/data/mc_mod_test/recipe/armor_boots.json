@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_nb_boots",
+  "key": {
+    "a": "mc_mod_test:ye_shen_gou_nai",
+    "c": "mc_mod_test:wu_di_kuang"
+  },
+  "pattern": [
+    "a a",
+    "c c",
+    "a a"
+  ],
+  "result": {
+    "id": "mc_mod_test:armor_boots"
+  }
+}

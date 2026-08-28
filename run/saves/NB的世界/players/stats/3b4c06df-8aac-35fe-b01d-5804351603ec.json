@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:skeleton": 2,
+      "minecraft:iron_golem": 5,
+      "minecraft:villager": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 397,
+      "minecraft:time_since_rest": 2747,
+      "minecraft:walk_one_cm": 5653,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 8,
+      "minecraft:walk_under_water_one_cm": 729,
+      "minecraft:play_time": 2747,
+      "minecraft:damage_dealt": 5500,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 2747,
+      "minecraft:fall_one_cm": 2779,
+      "minecraft:total_world_time": 2761,
+      "minecraft:fly_one_cm": 82120,
+      "minecraft:walk_on_water_one_cm": 189,
+      "minecraft:crouch_one_cm": 177,
+      "minecraft:sneak_time": 358
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 1,
+      "minecraft:poppy": 3,
+      "minecraft:iron_ingot": 14
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 1
+    }
+  },
+  "DataVersion": 4903
+}

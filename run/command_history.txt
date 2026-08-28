@@ -1,0 +1,50 @@
+/gamemode survival
+/gamemode creative
+/clear
+/gamemode survival
+/gamemode creative
+/time set minecraft:day
+/clear
+/effect clear
+/clear
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/clear
+/gamemode survival
+/tp 0 ~ 0
+/effect clear
+/clear
+/effect clear
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/particle mc_mod_test:nb_particle ~ ~ ~
+/tp 0 0 0
+/particle mc_mod_test:nb_particle ~ ~ ~ 30 0 7
+/particle mc_mod_test:nb_particle ~ ~ ~ 30 0 7 10 10
+/particle mc_mod_test:nb_particle ~ ~ ~
+/tp 0 0 0
+/effect clear
+/gamemode survival
+/give @s mc_mod_test:niu_lai
+/tp 0 ~ 0
+/clear
+/gamemode creative
+/effect clear
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/tp 0 100 0
+/gamemode creative
+/clear
+/tp 0 100 0
+/tp 0 0 0
+/effect clear

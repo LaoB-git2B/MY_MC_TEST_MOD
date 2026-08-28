@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mc_mod_test:nb_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mc_mod_test:nb_armor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1009,
+      "minecraft:walk_one_cm": 3944,
+      "minecraft:total_world_time": 1238,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 21375,
+      "minecraft:mob_kills": 1,
+      "minecraft:sneak_time": 68,
+      "minecraft:play_time": 1009,
+      "minecraft:damage_dealt": 80,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 1009,
+      "minecraft:drop": 1
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:mutton": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:mutton": 1
+    }
+  },
+  "DataVersion": 4903
+}

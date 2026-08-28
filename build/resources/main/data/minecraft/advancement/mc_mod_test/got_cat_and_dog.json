@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:mc_mod_test/got_sb",
+  "criteria": {
+    "got_cat_and_dog": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mc_mod_test:cat_and_dog"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "你挖的没我快！你信不信？",
+    "icon": {
+      "id": "mc_mod_test:cat_and_dog"
+    },
+    "title": "耄耋与大狗，嚼嚼嚼"
+  },
+  "requirements": [
+    [
+      "got_cat_and_dog"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

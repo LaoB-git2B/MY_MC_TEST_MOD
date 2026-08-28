@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "craft_nb_leggings",
+  "key": {
+    "a": "mc_mod_test:ye_shen_gou_nai",
+    "b": "mc_mod_test:wu_di_kuang",
+    "c": "mc_mod_test:mo_wan"
+  },
+  "pattern": [
+    "aba",
+    "c c",
+    "a a"
+  ],
+  "result": {
+    "id": "mc_mod_test:armor_leggings"
+  }
+}

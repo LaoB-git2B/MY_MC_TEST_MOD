@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 43,
+      "minecraft:time_since_rest": 1040,
+      "minecraft:fall_one_cm": 18750,
+      "minecraft:walk_one_cm": 2575,
+      "minecraft:total_world_time": 1509,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 8067,
+      "minecraft:sneak_time": 13,
+      "minecraft:play_time": 1040,
+      "minecraft:jump": 28,
+      "minecraft:time_since_death": 1040
+    },
+    "minecraft:picked_up": {
+      "minecraft:poppy": 1
+    }
+  },
+  "DataVersion": 4903
+}
